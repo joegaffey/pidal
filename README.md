@@ -150,9 +150,26 @@ test.
 
 PIDAL is released under the [MIT License](LICENSE).
 
-Release executables bundle `HIDMaestro.Core.dll`, which is also MIT-licensed.
-See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and
-[licenses/HIDMaestro.LICENSE](licenses/HIDMaestro.LICENSE).
+Release executables bundle third-party components, all MIT-licensed. See
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for details and the full
+license texts in [`licenses/`](licenses/).
+
+## Acknowledgements
+
+PIDAL is only possible because of these excellent open source projects and the
+people behind them:
+
+- [HIDMaestro](https://github.com/hifihedgehog/HIDMaestro) by
+  [hifihedgehog](https://github.com/hifihedgehog) — the virtual HID PID wheel
+  that makes the abstraction work.
+- [Vortice.Windows](https://github.com/amerkoleci/Vortice.Windows) by
+  [Amer Koleci](https://github.com/amerkoleci) and contributors — the
+  DirectInput bindings that drive the physical wheel.
+- [SharpGenTools](https://github.com/SharpGenTools/SharpGenTools) contributors —
+  the interop runtime underneath Vortice.
+- The [.NET](https://github.com/dotnet/runtime) team and contributors.
+
+Thank you all.
 
 ## Design docs
 

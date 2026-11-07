@@ -17,4 +17,10 @@
     <ProjectReference Include="..\Pidal.DirectInput\Pidal.DirectInput.csproj" />
     <ProjectReference Include="..\Pidal.Virtual\Pidal.Virtual.csproj" />
   </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\LICENSE" Link="LICENSE" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.md" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\licenses\HIDMaestro.LICENSE" Link="licenses\HIDMaestro.LICENSE" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

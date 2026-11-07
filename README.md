@@ -146,6 +146,14 @@ test.
   software, and racing games while testing.
 - This is a motor-control path. Start with low force.
 
+## License
+
+PIDAL is released under the [MIT License](LICENSE).
+
+Release executables bundle `HIDMaestro.Core.dll`, which is also MIT-licensed.
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and
+[licenses/HIDMaestro.LICENSE](licenses/HIDMaestro.LICENSE).
+
 ## Design docs
 
 - [SPEC.md](docs/SPEC.md) — architecture, contracts, PID report handling, safety.
